@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/UserDesign/static/css/main.2790bc50.css",
+    "main.js": "/UserDesign/static/js/main.5e4b8329.js",
+    "index.html": "/UserDesign/index.html",
+    "main.2790bc50.css.map": "/UserDesign/static/css/main.2790bc50.css.map",
+    "main.5e4b8329.js.map": "/UserDesign/static/js/main.5e4b8329.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2790bc50.css",
+    "static/js/main.5e4b8329.js"
+  ]
+}
